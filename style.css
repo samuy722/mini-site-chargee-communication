@@ -1,0 +1,413 @@
+/* ------------------------------
+   STYLE GÉNÉRAL
+------------------------------ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f4ed;
+    color: #17243a;
+    line-height: 1.6;
+}
+
+
+/* ------------------------------
+   MENU
+------------------------------ */
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    background-color: #17243a;
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    padding: 20px;
+
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d8c99b;
+}
+
+
+/* ------------------------------
+   SECTIONS
+------------------------------ */
+
+section {
+    min-height: 100vh;
+
+    padding: 120px 10% 80px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* ------------------------------
+   TITRES
+------------------------------ */
+
+h1 {
+    font-size: 55px;
+    max-width: 800px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 38px;
+    margin-bottom: 25px;
+    white-space: nowrap;
+}
+
+
+/* ------------------------------
+   TEXTES
+------------------------------ */
+
+p {
+    max-width: 750px;
+    font-size: 18px;
+}
+
+#accueil {
+    position: relative;
+
+    background-image: 
+        linear-gradient(rgba(247, 244, 237, 0.65), rgba(247, 244, 237, 0.65)),
+        url("fond\ bureau.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    align-items: center;
+    text-align: center;
+}
+
+#accueil .accroche {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#accueil .bouton {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sur-titre {
+    color: #8a7650;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+#accueil h1 {
+    font-size: 65px;
+    max-width: 900px;
+    margin-bottom: 25px;
+}
+
+.accroche {
+    font-size: 22px;
+    max-width: 650px;
+    margin-bottom: 35px;
+}
+
+.bouton {
+    display: inline-block;
+    width: fit-content;
+
+    background-color: #17243a;
+    color: white;
+
+    padding: 14px 25px;
+
+    text-decoration: none;
+    border-radius: 5px;
+
+    font-weight: bold;
+}
+
+.bouton:hover {
+    background-color: #8a7650;
+}
+
+/* ------------------------------
+   SECTION LE MÉTIER
+------------------------------ */
+
+#metier {
+    background-color: white;
+}
+
+.intro-section {
+    max-width: 800px;
+    font-size: 19px;
+    margin-bottom: 45px;
+}
+
+.cartes-metier {
+    display: flex;
+    gap: 25px;
+    max-width: 1100px;
+}
+
+.carte {
+    background-color: #f7f4ed;
+    padding: 30px;
+    border-radius: 12px;
+    flex: 1;
+    transition: transform 0.3s;
+}
+
+.carte:hover {
+    transform: translateY(-5px);
+}
+
+.carte h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.carte p {
+    font-size: 16px;
+}
+
+/* ------------------------------
+   MISSIONS
+------------------------------ */
+
+#missions {
+    background-color: #f7f4ed;
+}
+
+.grille-missions {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+}
+
+.carte-mission {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e8e3d8;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.carte-mission:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(23, 36, 58, 0.08);
+}
+
+.icone {
+    font-size: 32px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.carte-mission h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.carte-mission p {
+    font-size: 15px;
+}
+
+/* ------------------------------
+   ENVIRONNEMENTS DE TRAVAIL
+------------------------------ */
+
+#parcours {
+    background-color: white;
+}
+
+.environnements {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+}
+
+.environnement {
+    padding: 28px;
+    border-left: 4px solid #8a7650;
+    background-color: #f7f4ed;
+}
+
+.environnement h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.environnement p {
+    font-size: 15px;
+}
+
+/* ------------------------------
+   FORMATIONS
+------------------------------ */
+
+#formations {
+    background-color: #f7f4ed;
+}
+
+.formations-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 1000px;
+}
+
+.formation {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+
+    background-color: white;
+
+    padding: 28px;
+
+    border-radius: 12px;
+}
+
+.numero {
+    font-size: 24px;
+    font-weight: bold;
+    color: #8a7650;
+}
+
+.formation h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.formation p {
+    font-size: 16px;
+}
+
+/* ------------------------------
+   MON PROFIL
+------------------------------ */
+
+#profil {
+    background-color: white;
+}
+
+.profil-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+}
+
+.profil-bloc {
+    background-color: #f7f4ed;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.profil-bloc h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.profil-bloc ul {
+    padding-left: 20px;
+}
+
+.profil-bloc li {
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+/* ------------------------------
+   SOURCES
+------------------------------ */
+
+#sources {
+    background-color: #f7f4ed;
+}
+
+.sources-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+}
+
+.source {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e8e3d8;
+}
+
+.source h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.source p {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.source a {
+    color: #8a7650;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.source a:hover {
+    color: #17243a;
+}
+
+.bouton {
+    display: inline-block;
+    width: fit-content;
+
+    background-color: #17243a;
+    color: white;
+
+    padding: 14px 25px;
+
+    text-decoration: none;
+    border-radius: 5px;
+
+    font-weight: bold;
+}
+
+.bouton:hover {
+    background-color: #8a7650;
+}
+
+.icone-fleche {
+    width: 18px;
+    height: 18px;
+    margin-left: 10px;
+    vertical-align: middle;
+    filter: brightness(0) invert(1);
+}
