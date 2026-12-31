@@ -384,3 +384,29 @@ footer a:hover {
     vertical-align: middle;
     filter: brightness(0) invert(1);
 }
+
+.retour-haut {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #17243a;
+    color: white;
+
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+
+    border-radius: 50%;
+}
+
+.retour-haut:hover {
+    background-color: #8a7650;
+}
