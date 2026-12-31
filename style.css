@@ -376,3 +376,9 @@ footer a {
 footer a:hover {
     color: white;
 }
+
+.bouton img {
+    width: 18px;
+    height: auto;
+    vertical-align: middle;
+}
