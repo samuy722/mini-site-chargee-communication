@@ -382,4 +382,5 @@ footer a:hover {
     height: 18px;
     object-fit: contain;
     vertical-align: middle;
+    filter: brightness(0) invert(1);
 }
